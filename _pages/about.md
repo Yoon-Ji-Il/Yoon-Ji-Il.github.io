@@ -15,7 +15,7 @@ My research interests lie at the intersection of human motion and robotics. I am
 
 - Human Motion Modeling
 - Robotics
-- Vision-Language-Action (VLA) Models
+- Physical World
 
 ## Education
 
