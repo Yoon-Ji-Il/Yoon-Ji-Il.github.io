@@ -39,7 +39,7 @@ html[data-theme="dark"] .cv-venue { color: #93c5fd; }
 
 ## Research Interests
 
-<div class="cv-desc">Human Motion Modeling · Robotics · Vision-Language-Action (VLA) Models</div>
+<div class="cv-desc">Human Motion Modeling · Robotics · Physical World</div>
 
 ## Publications
 
